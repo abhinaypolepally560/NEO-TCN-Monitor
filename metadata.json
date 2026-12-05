@@ -1,0 +1,6 @@
+{
+  "name": "NeoGuard EEG",
+  "description": "AI-powered neonatal single-channel EEG seizure detection research prototype using lightweight Temporal Convolutional Networks with false alarm minimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
